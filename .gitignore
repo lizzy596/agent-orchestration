@@ -32,6 +32,23 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+workspace/
+
+# Local SQLite database and LLM cache
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# IDE and OS files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+
 ### VS Code ###
 .vscode/
 
