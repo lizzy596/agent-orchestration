@@ -100,7 +100,7 @@ public final class LlmAgentClient {
         try {
             ObjectNode requestBody = objectMapper.createObjectNode();
             requestBody.put("model", targetModel);
-            requestBody.put("temperature", 0.1);
+
 
             ObjectNode responseFormat = requestBody.putObject("response_format");
             responseFormat.put("type", "json_object");

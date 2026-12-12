@@ -68,7 +68,14 @@ public class Main {
                         "org.springframework.boot:spring-boot-starter-validation",
                         "org.springframework.boot:spring-boot-starter-test",
                         "org.xerial:sqlite-jdbc",
-                        "org.postgresql:postgresql"
+                        "org.postgresql:postgresql",
+                        "com.fasterxml.jackson.core:jackson-databind",
+                        "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+                        "org.junit.jupiter:junit-jupiter",
+                        "org.junit.jupiter:junit-jupiter-api",
+                        "org.junit.jupiter:junit-jupiter-engine",
+                        "org.junit.jupiter:junit-jupiter-params",
+                        "org.junit.platform:junit-platform-launcher"
                 ),
                 false
         );
