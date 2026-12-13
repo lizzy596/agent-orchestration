@@ -1,0 +1,5 @@
+# agent_orchestration_sample
+
+This orchestrator uses a directed acyclic graph (DAG) workflow, human-in-the-loop approval gates, and automated failure recovery. 
+
+It starts from the user's goal and scenario mode (such as Greenfield, Brownfield, or Ambiguous), optionally gathers codebase and Git baseline context (ContextLineageService). It routes tasks across different models with disk-backed response caching (LlmResponseCache), and enforces library/policy rules via PolicyGuardrailEngine. During execution, it coordinates specialized stages—requirements, clarification, architecture design, code generation, test generation, documentation, and validation—pausing at checkpoints (AMBIGUITY_CLARIFICATION, DESIGN_REVIEW, and release approval) for human sign-off or scope adjustments, while a recovery controller handles retries, replanning (ARCHITECT), or clean workspace rollbacks (ROLLED_BACK) when a stage fails before emitting final release artifacts like RELEASE_SUMMARY.json.
